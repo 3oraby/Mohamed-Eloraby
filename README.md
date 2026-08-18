@@ -14,7 +14,7 @@
 
 📞 Phone: +201011088624  
 ✉️ Email: [mohamedahmed21102003@gmail.com](mailto:mohamedahmed21102003@gmail.com)  
-🔗 LinkedIn: [Mohamed El-Oraby](https://www.linkedin.com/in/your-linkedin)  
-📘 Facebook: [Profile](https://www.facebook.com/your-profile)  
+🔗 LinkedIn: [Mohamed El-Oraby](https://linkedin.com/in/mohamed-eloraby-38607730b)  
+📘 Facebook: [Profile](https://www.facebook.com/share/1daxFhXKpK/?mibextid=wwXIfr)  
 💻 Codeforces: [oraby2110](https://codeforces.com/profile/oraby2110)
 
